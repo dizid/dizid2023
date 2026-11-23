@@ -26,7 +26,7 @@
 
 <h3>4. LaunchPilot: count before you call</h3>
 
-<p><a href="https://launchpilot.marketing">LaunchPilot</a> is a launch checklist for indie developers: 33 tasks in 4 phases, with AI-written first drafts for each task. Stack: Vue 3, Tailwind CSS, Supabase, Netlify Functions, the Claude API and Stripe.</p>
+<p>LaunchPilot is a launch checklist for indie developers: 33 tasks in 4 phases, with AI-written first drafts for each task. Stack: Vue 3, Tailwind CSS, Supabase, Netlify Functions, the Claude API and Stripe.</p>
 
 <p>The browser never talks to Anthropic. A serverless proxy verifies the login token, takes the user ID from that token rather than the request, checks the plan's monthly quota, and only then calls Claude. A later review found no limit on input size; it now rejects anything over 100,000 characters.</p>
 
