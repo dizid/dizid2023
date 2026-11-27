@@ -6,6 +6,9 @@
  * function sees it. The list is the same as before: all records of the Projects table,
  * newest first, mapped to the fields the page shows.
  *
+ * Retired projects (site gone) stay in Airtable as history but are left out of the
+ * list here, so the page never links to a dead site: see RETIRED_PROJECT_HOSTS.
+ *
  * Env (Netlify): AIRTABLE_API_KEY / AIRTABLE_BASE_ID / AIRTABLE_TABLE_NAME, falling
  * back to the existing VITE_* names so it works without changing the env vars.
  */
@@ -57,6 +60,25 @@ export function mapRecord(record: AirtableRecord): Project {
   }
 }
 
+/**
+ * Sites that are gone for good (checked Nov 27 2026): unplugged.cv answers 404 and
+ * dailydog.dizid.com no longer resolves. Their Airtable rows are kept; only the
+ * public list skips them. Add a host here when a project's site goes offline.
+ */
+export const RETIRED_PROJECT_HOSTS = new Set(['unplugged.cv', 'dailydog.dizid.com'])
+
+/** True when the project's link points at a retired site (www. ignored). */
+export function isRetiredProject(project: Pick<Project, 'url'>): boolean {
+  if (!project.url) return false
+  try {
+    const host = new URL(project.url).hostname.toLowerCase().replace(/^www\./, '')
+    return RETIRED_PROJECT_HOSTS.has(host)
+  } catch {
+    // A malformed link is not a retired site; the card just shows it as before.
+    return false
+  }
+}
+
 const json = (body: unknown, status: number, extraHeaders: Record<string, string> = {}) =>
   new Response(JSON.stringify(body), {
     status,
@@ -91,7 +113,7 @@ export default async (req: Request) => {
         return json({ error: 'Projects are unavailable right now' }, 502)
       }
       const data = (await res.json()) as { records: AirtableRecord[]; offset?: string }
-      projects.push(...data.records.map(mapRecord))
+      projects.push(...data.records.map(mapRecord).filter((project) => !isRetiredProject(project)))
       offset = data.offset
     } while (offset)
 
