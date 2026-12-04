@@ -38,5 +38,7 @@
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
     # GA4 (T-0727): the Google hosts in script-src/connect-src are for gtag.js; the sha256 is the
-    # inline gtag snippet in index.html (npm test fails if the two drift apart).
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-WpzKLWhd1sC+CNzmWixrGwv5dgkSBovHu9KdLwaWbUg=' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.airtable.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    # inline gtag snippet in index.html (npm test fails if the two drift apart). gtag.js sends its
+    # hits to the bare analytics.google.com (not matched by *.analytics.google.com) and, for Google
+    # signals, to www.google.com and stats.g.doubleclick.net: seen blocked in Chromium, Dec 4 2026.
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-WpzKLWhd1sC+CNzmWixrGwv5dgkSBovHu9KdLwaWbUg=' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.airtable.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google.com https://stats.g.doubleclick.net; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
