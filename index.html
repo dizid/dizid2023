@@ -3,6 +3,16 @@
 
 <head>
   <meta charset="UTF-8" />
+  <!-- Google tag (gtag.js): GA4 property "Dizid homepage" (board task T-0727).
+       The CSP in netlify.toml allows the inline part below by its sha256 hash, so any
+       change to it (even spaces) needs a new hash; npm test checks the two still match. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DWTGKT3FN7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DWTGKT3FN7');
+  </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- title, meta description, canonical, OG tags, and JSON-LD are set per-route
