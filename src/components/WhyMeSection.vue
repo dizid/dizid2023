@@ -26,7 +26,7 @@ const reasons = [
   {
     icon: 'fa-solid fa-comments',
     title: 'Plain language, EU-friendly',
-    text: 'No jargon. Dutch or English, EU timezone, direct contact with no agency overhead, and invoicing in EUR.'
+    text: 'No jargon. Dutch or English, a Dutch company (KvK), direct contact with no agency overhead, and invoicing in EUR.'
   }
 ]
 </script>

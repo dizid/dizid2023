@@ -30,7 +30,7 @@ useBreadcrumbSchema([
 const faqs = [
   {
     question: 'Is Dizid a company or a freelancer?',
-    answer: "Dizid is Marc de Ruijter working solo, based in the Netherlands — not an agency. There's no account manager or project layer; you work directly with the person writing the code."
+    answer: "Dizid is Marc de Ruijter working solo — not an agency. Dizid is a Dutch company (KvK); Marc lives in Chiang Mai, Thailand, and works remotely for clients in the Netherlands and the rest of Europe. There's no account manager or project layer; you work directly with the person writing the code."
   },
   {
     question: 'What does Dizid specialize in?',
@@ -55,7 +55,8 @@ const faqs = [
         <p class="what-is-intro">
           Dizid is the web development practice of Marc de Ruijter, a Vue.js developer
           and digital craftsman with over 25 years of experience building responsive
-          websites and web applications. Based in the Netherlands, Dizid specializes in
+          websites and web applications. Based in Chiang Mai, Thailand, and working remotely
+          for clients in Europe, Dizid specializes in
           Vue.js development and AI integrations — turning ideas into deployed products,
           usually in 2-4 weeks.
         </p>
