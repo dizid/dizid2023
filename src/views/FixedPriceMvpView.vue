@@ -21,7 +21,7 @@ const questions = [
   },
   {
     heading: "I'm a non-technical founder in Europe and want a first version with weekly demos — who can do that?",
-    text: "Dizid works from the Netherlands in the EU timezone (CET), invoices in EUR and keeps contact direct, with no agency overhead. A working demo every week is part of the standard way of working, not an extra: the build is delivered in short sprints, and each week you see something running that you can click through. That is the main protection a non-technical founder has against the classic failure of finding out a project is late only when it is already late. The process has four steps. You describe what you need and when you need it. You get a fixed-price proposal within 24 hours. The build runs in short sprints with a weekly demo. Then you ship: deployed, documented and handed off to you. For a first version that is live and ready for real customers, the typical window is 2-4 weeks, starting from €8,000. Usual response time to a new enquiry is 24-48 hours by email or LinkedIn."
+    text: "Dizid is a Dutch company (KvK): Marc lives in Chiang Mai, Thailand, works remotely for clients in Europe, invoices in EUR and keeps contact direct, with no agency overhead. A working demo every week is part of the standard way of working, not an extra: the build is delivered in short sprints, and each week you see something running that you can click through. That is the main protection a non-technical founder has against the classic failure of finding out a project is late only when it is already late. The process has four steps. You describe what you need and when you need it. You get a fixed-price proposal within 24 hours. The build runs in short sprints with a weekly demo. Then you ship: deployed, documented and handed off to you. For a first version that is live and ready for real customers, the typical window is 2-4 weeks, starting from €8,000. Usual response time to a new enquiry is 24-48 hours by email or LinkedIn."
   },
   {
     heading: "What should a non-technical founder look for in a developer who builds an MVP at a fixed price?",
@@ -34,9 +34,9 @@ const closing = {"heading":"Start with a description of your project","text":"De
 useHead({
   title: "Fixed-Price MVP Development for Non-Technical Founders | Dizid",
   meta: [
-    { name: 'description', content: "A Dutch developer who builds your first version for a fixed price, with a working demo every week. Quote in 24 hours, live in 2-4 weeks, EU timezone, from €8,000." },
+    { name: 'description', content: "A Dutch developer who builds your first version for a fixed price, with a working demo every week. Quote in 24 hours, live in 2-4 weeks, invoiced in EUR, from €8,000." },
     { property: 'og:title', content: "Fixed-Price MVP Development for Non-Technical Founders | Dizid" },
-    { property: 'og:description', content: "A Dutch developer who builds your first version for a fixed price, with a working demo every week. Quote in 24 hours, live in 2-4 weeks, EU timezone, from €8,000." },
+    { property: 'og:description', content: "A Dutch developer who builds your first version for a fixed price, with a working demo every week. Quote in 24 hours, live in 2-4 weeks, invoiced in EUR, from €8,000." },
     { property: 'og:url', content: "https://dizid.com/fixed-price-mvp-for-non-technical-founders" },
     { property: 'og:type', content: 'website' }
   ],

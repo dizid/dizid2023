@@ -14,7 +14,7 @@ const stats = [
   { value: '25+', label: 'Years in IT' },
   { value: '20+', label: 'Products shipped' },
   { value: '2-4', label: 'Weeks to launch' },
-  { value: 'EU', label: 'Timezone (CET)' }
+  { value: 'NL', label: 'Dutch company (KvK)' }
 ]
 
 const scrollToProof = () => {

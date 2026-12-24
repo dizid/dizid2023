@@ -131,7 +131,7 @@ const stats = [
   { value: '20+', label: 'Products Shipped' },
   { value: '25+', label: 'Years in IT' },
   { value: '2-4', label: 'Weeks per MVP' },
-  { value: 'EU', label: 'Timezone (CET)' }
+  { value: 'NL', label: 'Dutch company (KvK)' }
 ]
 </script>
 
@@ -341,7 +341,7 @@ const stats = [
           <div class="why-card">
             <div class="why-icon"><i class="fa-solid fa-globe-europe"></i></div>
             <h3>EU Friendly</h3>
-            <p>Dutch native, fluent English, EU timezone. Direct communication, no agency overhead, invoicing in EUR.</p>
+            <p>Dutch native, fluent English, Dutch company (KvK). Based in Chiang Mai, Thailand, working remotely for clients in Europe. Direct communication, no agency overhead, invoicing in EUR.</p>
           </div>
         </div>
       </div>
