@@ -29,11 +29,12 @@ const formatDate = (isoDate) =>
   })
 
 useHead({
-  title: () => `${post.value.title} | Dizid`,
+  // seoTitle (optional, brand included) sets only the page title and share title; the H1 stays `title`
+  title: () => post.value.seoTitle || `${post.value.title} | Dizid`,
   meta: [
     { name: 'description', content: () => post.value.description },
     { name: 'author', content: 'Marc de Ruijter' },
-    { property: 'og:title', content: () => post.value.title },
+    { property: 'og:title', content: () => (post.value.seoTitle ? post.value.seoTitle.replace(/ \| Dizid$/, '') : post.value.title) },
     { property: 'og:description', content: () => post.value.description },
     { property: 'og:url', content: canonicalUrl },
     { property: 'og:type', content: 'article' },
