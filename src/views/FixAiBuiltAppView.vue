@@ -8,9 +8,9 @@ import QuickOffers from '../components/QuickOffers.vue'
 import FaqSection from '../components/FaqSection.vue'
 
 const PAGE_URL = 'https://dizid.com/hire/fix-ai-built-app'
-const PAGE_TITLE = 'Fix or finish your AI-built app | Dizid'
+const PAGE_TITLE = 'Fix AI-built app: I debug, finish and ship what AI started | Dizid'
 const PAGE_DESCRIPTION =
-  'Built with Lovable, Bolt, Cursor or Replit and stuck before launch? I fix logins, payments, data security, emails and deploys, and get it live.'
+  'Fix an AI-built app and get it shipped. Send the repo or the URL, get a clear check + fix plan, then go live. 25+ years in IT.'
 
 // The hire form reads ?project= and preselects "Fix or finish an app..."
 const CONTACT_LINK = '/hire?project=fix-finish#contact-hire'

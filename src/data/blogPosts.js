@@ -17,7 +17,8 @@ export const blogPosts = [
   {
     slug: 'duplicate-stripe-subscriptions-one-customer',
     title: "Customer charged twice? Stop duplicate Stripe subscriptions",
-    description: "Why a customer ends up with two Stripe subscriptions, and how to stop it: one Customer, a server check, the billing portal, webhook alerts. Nov 2026.",
+    seoTitle: "Duplicate Stripe subscriptions: find, cancel and prevent them | Dizid",
+    description: "A customer charged twice is a refund and a support ticket. Find duplicate Stripe subscriptions, cancel the right one and stop it recurring in code.",
     datePublished: '2026-11-15',
     dateModified: '2026-11-15'
   },
@@ -262,20 +263,23 @@ export const blogPosts = [
   {
     slug: 'ai-built-app-broken-on-phones-fixes',
     title: "Your AI-built app looks broken on phones: the fixes that matter",
-    description: "Your app works on a laptop but breaks on phones? Fix sideways scrolling, cut-off screens, zooming forms and tiny buttons, with prompts for your AI tool.",
+    seoTitle: "Why your AI-built app looks fine on desktop but not mobile | Dizid",
+    description: "Your AI-built app looks fine on your laptop and wrong on every phone. The viewport, layout and touch bugs to check first — and when to get help.",
     datePublished: '2026-11-10',
     dateModified: '2026-11-10'
   },
   {
     slug: 'supabase-project-paused-free-plan',
     title: "Supabase paused your project: why, and how to keep your app up",
-    description: "Supabase paused your free project and your app stopped working? Why it happens, how to restore it, what to back up, and how to stop it happening again.",
+    seoTitle: "Supabase paused your project? Why it happens & how to fix it | Dizid",
+    description: "Project paused by Supabase? Unpause it, then stop it happening again: keep-alive options, when to move to a paid plan, and a checklist.",
     datePublished: '2026-11-10',
     dateModified: '2026-11-10'
   },
   {
     slug: 'roll-back-broken-deploy-netlify-vercel-lovable-bolt',
     title: "Roll back a broken deploy on Netlify, Vercel, Lovable and Bolt",
+    seoTitle: "Roll back a broken deploy: Netlify, Vercel, Lovable, Bolt | Dizid",
     description: "A deploy broke your app? How to roll back on Netlify, Vercel, Lovable, Bolt or GitHub, what a rollback does not undo, and how to prevent the next one.",
     datePublished: '2026-11-10',
     dateModified: '2026-11-10'
