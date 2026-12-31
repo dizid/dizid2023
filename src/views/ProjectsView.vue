@@ -34,7 +34,7 @@ useBreadcrumbSchema([
 // products as the homepage's proof section (src/data/caseStudies.js), not old
 // experiments. Also what visitors keep if Airtable is down.
 const FALLBACK_ICONS = {
-  'HappyRoam.travel': 'fa-solid fa-earth-asia',
+  'HappyRoam': 'fa-solid fa-earth-asia',
   'TestSwap.dev': 'fa-solid fa-vial-circle-check',
   'Foreground.info': 'fa-solid fa-chart-line'
 }

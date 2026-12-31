@@ -16,7 +16,7 @@
 
 ## Live products Marc built and runs
 - Foreground (https://foreground.info): shows which businesses ChatGPT, Gemini, Claude and Grok recommend for a customer's questions, and how to get named.
-- HappyRoam Thailand (https://happyroam.travel): Thailand travel planner with visa help, onward tickets, 400+ places and AI itineraries.
+- HappyRoam Thailand (https://happyroam.dizid.com): Thailand travel planner with visa help, onward tickets, 400+ places and AI itineraries.
 - Wu Xing Zodiac (https://wuxingzodiac.me): Chinese zodiac and five-element site with a paid personal PDF reading.
 - TestSwap (https://testswap.dev): indie developers test each other's apps for credits.
 - TuneCraft (https://tunecraft.music): a personal music library and smart playlists on top of YouTube.

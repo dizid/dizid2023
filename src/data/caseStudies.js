@@ -6,12 +6,12 @@
 // is optional — ProofSection only renders the "Built with" line when present.
 export const caseStudies = [
   {
-    title: 'HappyRoam.travel',
+    title: 'HappyRoam',
     subtitle: 'For travellers heading to Thailand',
     description: 'Visa rules, onward-ticket checks, trip plans and safety info in one app: a 60-second visa wizard, AI trip plans and packing lists, onward tickets with a PDF, 400+ places and 46 guides. Free to start, with a paid AI subscription and paid onward tickets. Built solo.',
     tech: ['Vue 3', 'TypeScript', 'Neon PostgreSQL', 'Claude API', 'Stripe', 'Netlify Functions'],
     timeline: '5 weeks',
-    url: 'https://happyroam.travel',
+    url: 'https://happyroam.dizid.com',
     metric: 'Visa check in 60 seconds'
   },
   {

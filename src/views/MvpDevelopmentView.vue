@@ -40,12 +40,12 @@ const caseStudies = [
     url: 'https://foreground.info'
   },
   {
-    title: 'HappyRoam.travel',
+    title: 'HappyRoam',
     subtitle: 'Thailand Travel App with Paid AI Tools',
     description: 'One app for travellers to Thailand: a 60-second visa wizard, AI trip plans and packing lists, onward tickets with a PDF, 400+ places and 46 guides. Paid AI subscription with a free trial, plus paid onward tickets. Solo build from concept to production.',
     tech: ['Vue 3', 'TypeScript', 'Neon PostgreSQL', 'Claude API', 'Stripe', 'Netlify Functions'],
     timeline: '5 weeks',
-    url: 'https://happyroam.travel'
+    url: 'https://happyroam.dizid.com'
   },
   {
     title: 'Site Improver',
