@@ -27,7 +27,7 @@ export const aiFeaturesPages = {
     h1: 'Freelance developer die AI-functies toevoegt aan je bestaande webapp',
     intro: {
       heading: 'Voor wie deze pagina is',
-      text: 'Deze pagina is voor ondernemers en oprichters die al een website of webapplicatie hebben draaien en daar AI-functies in willen: een chatassistent, automatisch gegenereerde content of slimme automatisering van werk dat nu handmatig gebeurt. Je hoeft zelf niet technisch te zijn. Je werkt met één persoon: Marc de Ruijter, Nederlands developer en projectleider met meer dan 25 jaar IT-ervaring en 20+ opgeleverde producten. Je beschrijft wat je nodig hebt, je krijgt binnen 24 uur een offerte met vaste prijs op basis van een vaste scope, en daarna zie je elke week een werkende demo. Aan het eind is het gedeployd, gedocumenteerd en overgedragen. Niet geschikt voor enterprise-trajecten die vanaf dag één een groot team nodig hebben; dat wordt vooraf gezegd, niet halverwege.'
+      text: 'Deze pagina is voor ondernemers en oprichters die al een website of webapplicatie hebben draaien en daar AI-functies in willen: een chatassistent, automatisch gegenereerde content of slimme automatisering van werk dat nu handmatig gebeurt. Je hoeft zelf niet technisch te zijn. Je werkt met één persoon: Marc de Ruijter, Nederlands developer en projectleider met 25+ jaar IT-ervaring en 20+ opgeleverde producten. Je beschrijft wat je nodig hebt, je krijgt binnen 24 uur een offerte met vaste prijs op basis van een vaste scope, en daarna zie je elke week een werkende demo. Aan het eind is het gedeployd, gedocumenteerd en overgedragen. Niet geschikt voor enterprise-trajecten die vanaf dag één een groot team nodig hebben; dat wordt vooraf gezegd, niet halverwege.'
     },
     questions: [
       {
@@ -61,7 +61,7 @@ export const aiFeaturesPages = {
     h1: 'Add AI features to your existing website or web app',
     intro: {
       heading: 'Who this is for',
-      text: 'This page is for business owners and founders in Europe who already have a website or web app running and want AI in it: a chat assistant, automatically generated content, or smart automation of work that is done by hand today, without hiring a full team. You don\'t need to be technical. You work with one person: Marc de Ruijter, a Dutch developer and project lead with more than 25 years in IT and 20+ shipped products. You describe what you need, you get a fixed-price quote for a fixed scope within 24 hours, and after that you see a working demo every week. At the end it is deployed, documented and handed off. It is not the right fit for enterprise projects that need a large team from day one, and that is said upfront rather than discovered halfway through.'
+      text: 'This page is for business owners and founders in Europe who already have a website or web app running and want AI in it: a chat assistant, automatically generated content, or smart automation of work that is done by hand today, without hiring a full team. You don\'t need to be technical. You work with one person: Marc de Ruijter, a Dutch developer and project lead with 25+ years in IT and 20+ shipped products. You describe what you need, you get a fixed-price quote for a fixed scope within 24 hours, and after that you see a working demo every week. At the end it is deployed, documented and handed off. It is not the right fit for enterprise projects that need a large team from day one, and that is said upfront rather than discovered halfway through.'
     },
     questions: [
       {

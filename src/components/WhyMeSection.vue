@@ -39,7 +39,7 @@ const reasons = [
           <h2 class="section-title">Why work with me</h2>
 
           <p class="why-lead">
-            I'm Marc de Ruijter, a Dutch web developer with over 25 years in IT.
+            I'm Marc de Ruijter, a Dutch web developer with 25+ years in IT.
             You talk to me, not to an account manager, and I'm accountable for the result.
           </p>
 

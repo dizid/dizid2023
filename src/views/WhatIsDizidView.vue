@@ -54,7 +54,7 @@ const faqs = [
         <h1 class="what-is-title">What is Dizid?</h1>
         <p class="what-is-intro">
           Dizid is the web development practice of Marc de Ruijter, a Vue.js developer
-          and digital craftsman with over 25 years of experience building responsive
+          and digital craftsman with 25+ years in IT, building responsive
           websites and web applications. Based in Chiang Mai, Thailand, and working remotely
           for clients in Europe, Dizid specializes in
           Vue.js development and AI integrations — turning ideas into deployed products,
