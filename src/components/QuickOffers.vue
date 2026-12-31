@@ -26,7 +26,10 @@ import { quickOffers } from '../data/services.js'
           </span>
           <span class="quick-offer-price">{{ offer.price }}</span>
         </div>
-        <router-link to="/hire#contact-hire" class="quick-offer-cta">
+        <router-link
+          :to="{ path: '/hire', query: { project: offer.project }, hash: '#contact-hire' }"
+          class="quick-offer-cta"
+        >
           Ask for this <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
         </router-link>
       </div>

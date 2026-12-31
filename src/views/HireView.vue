@@ -1,5 +1,5 @@
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useHead } from '@unhead/vue'
 import { useBreadcrumbSchema } from '../composables/useBreadcrumbSchema.js'
@@ -31,16 +31,18 @@ useBreadcrumbSchema([
 
 const formData = ref({ name: '', email: '', project: '', budget: '', message: '' })
 
-// Links like /hire?project=fix-finish#contact-hire (from /hire/fix-ai-built-app) preselect
-// the project type. Set after mount, so the prerendered form and hydration still match.
+// Links like /hire?project=ai-notice#contact-hire (quick offers, /hire/fix-ai-built-app)
+// preselect the project type. Applied after mount, so the prerendered form and hydration
+// still match; watched because "Ask for this" on /hire itself does not remount the page.
 const PROJECT_OPTIONS = ['ai-chat-assistant', 'ai-notice', 'fix-finish', 'ai-integration', 'mvp', 'saas', 'consulting', 'other']
 const route = useRoute()
-onMounted(() => {
-  const requested = route.query.project
-  if (typeof requested === 'string' && PROJECT_OPTIONS.includes(requested) && !formData.value.project) {
+const preselectProject = (requested) => {
+  if (PROJECT_OPTIONS.includes(requested)) {
     formData.value.project = requested
   }
-})
+}
+onMounted(() => preselectProject(route.query.project))
+watch(() => route.query.project, preselectProject)
 const isSubmitting = ref(false)
 const isSubmitted = ref(false)
 const submitError = ref(null)
