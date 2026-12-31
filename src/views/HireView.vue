@@ -16,7 +16,7 @@ useHead({
     { property: 'og:title', content: 'Hire a Vue.js & AI Developer | Dizid' },
     {
       property: 'og:description',
-      content: 'Full-stack developer with 25+ years IT experience and 20+ shipped products. I turn your idea into a deployed, AI-enhanced web application — fast.'
+      content: 'Full-stack developer with 25+ years in IT and 20+ shipped products. I turn your idea into a deployed, AI-enhanced web application — fast.'
     },
     { property: 'og:url', content: 'https://dizid.com/hire' },
     { property: 'og:type', content: 'website' }
@@ -157,7 +157,7 @@ const stats = [
             Web Apps in 2-4 Weeks
           </h1>
           <p class="hero-subtitle">
-            Full-stack developer with 25+ years IT experience and 20+ shipped products.
+            Full-stack developer with 25+ years in IT and 20+ shipped products.
             I turn your idea into a deployed, AI-enhanced web application — fast.
           </p>
           <div class="hero-actions">

@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     question: 'Who builds the MVP?',
-    answer: 'Marc de Ruijter, solo — not an agency. You work directly with the person writing the code, with 25+ years of IT experience and 20+ shipped products.'
+    answer: 'Marc de Ruijter, solo — not an agency. You work directly with the person writing the code, with 25+ years in IT and 20+ shipped products.'
   }
 ]
 </script>

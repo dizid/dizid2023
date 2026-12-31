@@ -10,9 +10,9 @@ const isMobileMenuOpen = ref(false)
 
 // Anchor links for homepage sections
 const anchorLinks = [
-  { name: 'How it works', href: '#process' },
-  { name: 'My work', href: '#proof' },
-  { name: 'Contact', href: '#contact' }
+  { name: 'How it works', href: '/#process' },
+  { name: 'My work', href: '/#proof' },
+  { name: 'Contact', href: '/#contact' }
 ]
 
 const handleScroll = () => {
@@ -24,9 +24,9 @@ const scrollToSection = (href) => {
 
   // If not on homepage, navigate home first then scroll
   if (route.path !== '/') {
-    router.push('/' + href)
+    router.push(href)
   } else {
-    const element = document.querySelector(href)
+    const element = document.querySelector(href.slice(1))
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' })
     }
