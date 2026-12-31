@@ -12,7 +12,7 @@ test('retired sites are left out: Unplugged CV and The Daily Dog (live rows, Nov
 })
 
 test('live sites, empty links and malformed links are kept', () => {
-  assert.equal(isRetiredProject({ url: 'https://happyroam.travel/' }), false)
+  assert.equal(isRetiredProject({ url: 'https://happyroam.dizid.com/' }), false)
   assert.equal(isRetiredProject({ url: 'https://dizid.com/' }), false)
   // A subdomain look-alike is not the retired host.
   assert.equal(isRetiredProject({ url: 'https://notunplugged.cv/' }), false)
