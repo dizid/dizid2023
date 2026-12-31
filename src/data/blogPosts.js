@@ -179,9 +179,10 @@ export const blogPosts = [
   {
     slug: 'harden-login-ai-built-app-supabase-firebase',
     title: "Secure the login of your AI-built app: 7 settings to check",
-    description: "Seven login settings to check in Supabase and Firebase: rate limits, leaked passwords, MFA, CAPTCHA and sessions. Checked in November 2026.",
+    seoTitle: "Supabase and Firebase Login: 7 Security Checks | Dizid",
+    description: "Secure the login of your AI-built app with 7 Supabase and Firebase checks: email confirmation, passwords, rate limits, CAPTCHA, MFA and sessions.",
     datePublished: '2026-11-10',
-    dateModified: '2026-11-10'
+    dateModified: '2026-12-31'
   },
   {
     slug: 'change-app-database-without-losing-data',
@@ -249,9 +250,10 @@ export const blogPosts = [
   {
     slug: 'api-key-exposed-ai-built-app-check',
     title: "Is your API key exposed? Check your AI-built app in 15 minutes",
-    description: "Which API keys may be public and which never? Check your AI-built app in 15 minutes, and what to do first if a secret key leaked. Checked in November 2026.",
+    seoTitle: "Exposed API Key? Check and Fix Your AI App | Dizid",
+    description: "Find out whether your Lovable, Bolt, Cursor or Replit app exposes a secret API key, which keys may be public, and what to do first after a leak.",
     datePublished: '2026-11-10',
-    dateModified: '2026-11-10'
+    dateModified: '2026-12-31'
   },
   {
     slug: 'spa-seo-lovable-bolt-google-cant-see',
@@ -301,9 +303,10 @@ export const blogPosts = [
   {
     slug: 'scheduled-jobs-cron-netlify-vercel-supabase',
     title: "Scheduled jobs for a small app: cron on Netlify, Vercel, Supabase",
-    description: "A job that silently stopped? Where to run scheduled jobs on Netlify, Vercel, Supabase or GitHub Actions: documented limits, UTC, safe repeats, heartbeats.",
+    seoTitle: "Cron Jobs on Netlify, Vercel & Supabase: Limits & Setup | Dizid",
+    description: "Where to run scheduled jobs on Netlify, Vercel, Supabase or GitHub Actions: documented limits, UTC timing, safe repeats and heartbeat checks.",
     datePublished: '2026-11-10',
-    dateModified: '2026-11-10'
+    dateModified: '2026-12-31'
   },
   {
     slug: 'stop-fake-bot-signups-app',
@@ -350,9 +353,10 @@ export const blogPosts = [
   {
     slug: 'gdpr-checklist-small-app',
     title: "GDPR for your app: 8 things to check before EU users sign up",
-    description: "Building an app for EU users? The 8 GDPR checks I do on small apps: processing agreements, data location, privacy notice, cookies, deletion, AI, 72 hours.",
+    seoTitle: "GDPR Checklist for a Small App: 8 Checks | Dizid",
+    description: "GDPR checklist for small apps with EU users: processing agreements, data location, privacy notice, cookies, user deletion, AI providers and data leaks.",
     datePublished: '2026-11-10',
-    dateModified: '2026-11-10'
+    dateModified: '2026-12-31'
   },
   {
     slug: 'app-database-backups-supabase-neon-firebase',
@@ -371,9 +375,10 @@ export const blogPosts = [
   {
     slug: 'slow-ai-built-app-fixes',
     title: "Why is my AI-built app slow? 7 causes and what to fix first",
-    description: "Your Lovable, Bolt or Cursor app feels slow? How to measure it in 10 minutes, the 7 usual causes (database, images, cold starts) and what to fix first.",
+    seoTitle: "Slow Lovable, Bolt or Cursor App? 7 Fixes | Dizid",
+    description: "Is your AI-built app slow? Match the symptom to the cause: database queries, missing indexes, large images, cold starts or slow external services.",
     datePublished: '2026-11-10',
-    dateModified: '2026-11-10'
+    dateModified: '2026-12-31'
   },
   {
     slug: 'hiring-developer-app-access-handover',

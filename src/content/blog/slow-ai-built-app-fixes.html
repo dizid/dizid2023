@@ -2,6 +2,15 @@
 
 <p><strong>Short answer:</strong> measure before you change anything. In most AI-built apps the time goes to the database (too many small queries, missing indexes, security rules that run per row), to loading everything at once, or to large images. Fix the biggest measured cause first; it is often a one-line change.</p>
 
+<h2>Match the symptom to the first thing to check</h2>
+<ul>
+<li><strong>Many similar requests on one page:</strong> look for one database query per item (N+1) in section 1.</li>
+<li><strong>Few requests, but each one slow:</strong> check indexes and security rules in sections 2 and 3.</li>
+<li><strong>A blank page while everything loads:</strong> check section 4 and the images in section 5.</li>
+<li><strong>Only the first visitor waits:</strong> check cold starts in section 6.</li>
+<li><strong>The page waits on an outside service:</strong> check section 7.</li>
+</ul>
+
 <h2>Measure first: 10 minutes</h2>
 
 <ol>
