@@ -2,6 +2,15 @@
 
 <p><strong>Short answer:</strong> use a schedule only for work that is driven by time. Pick the scheduler on the platform where your code and secrets already live. Make every run safe to repeat, keep each run short, and add a heartbeat check so you hear about a missed run.</p>
 
+<h2>Which platform to pick</h2>
+
+<ul>
+<li><strong>Netlify:</strong> Scheduled Functions use cron syntax in UTC, have a 30 second limit, and run only on published deploys.</li>
+<li><strong>Vercel:</strong> Cron Jobs run at most once a day at a loose time on Hobby, or up to once per minute on Pro. They run only on production and are not retried.</li>
+<li><strong>Supabase:</strong> Supabase Cron (<code>pg_cron</code>) fits work that is mostly SQL. The docs recommend at most 8 jobs at once and 10 minutes per job.</li>
+<li><strong>GitHub Actions:</strong> a schedule runs at most every 5 minutes, in UTC by default, and can be delayed. Public repos pause it after 60 days without activity.</li>
+</ul>
+
 <h2>1. Schedule or event?</h2>
 
 <p>A schedule fits work with no trigger except the clock:</p>

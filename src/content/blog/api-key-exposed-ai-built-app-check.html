@@ -2,6 +2,10 @@
 
 <p><strong>Short answer:</strong> some keys are meant to be public, and some must never be. Open your live site and search its JavaScript for secret key prefixes. Search your GitHub repo and its history too. If a secret key shows up, replace it at the provider first, then check the logs, then move the call to a server function.</p>
 
+<h2>What to do first if an API key is exposed</h2>
+
+<p>If a <strong>secret</strong> key is visible in your browser code or GitHub repository, replace it at the provider first. Then check the provider's logs and move the call to a server function. Deleting a committed .env file does not remove it from Git history. Some keys, such as Supabase publishable keys and Firebase web API keys, may be public when set up correctly; the list below shows which ones must never be public.</p>
+
 <h2>Why AI-built apps leak keys</h2>
 
 <p>Everything your app sends to the browser is public. A builder that puts an API call in the frontend puts the key there as well. Two common setups make this easy to do by accident:</p>
