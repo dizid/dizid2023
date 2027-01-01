@@ -134,6 +134,7 @@ const resetForm = () => {
             class="contact-form"
             name="contact"
             data-netlify="true"
+            method="post"
             @submit.prevent="handleSubmit"
           >
             <!-- Hidden field for Netlify Forms JS submission -->

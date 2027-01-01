@@ -412,6 +412,7 @@ const stats = [
               class="contact-form"
               name="hire"
               data-netlify="true"
+              method="post"
               @submit.prevent="handleSubmit"
             >
               <input type="hidden" name="form-name" value="hire" />
