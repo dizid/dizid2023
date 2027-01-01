@@ -1,7 +1,7 @@
 <script setup>
 // 3-step intake for the AI Visibility Fix Pack preview (T-1260). It only builds
 // a mailto: link: nothing is sent to or stored on a server, and there is no payment.
-import { computed, nextTick, reactive, ref } from 'vue'
+import { computed, nextTick, reactive, ref, watch } from 'vue'
 import { buildIntakeMailto, buildIntakeMessage, CONTACT_EMAIL, isWebsiteAddress, PLATFORMS } from '../data/geoFixPack.js'
 
 const props = defineProps({
@@ -21,13 +21,18 @@ const stepHeading = ref(null)
 
 const platformOptions = computed(() => [...PLATFORMS, props.text.otherPlatform])
 
-// Which fields belong to a step, and when each one is filled in correctly
-const stepFields = { website: ['website'], platform: ['platform'], business: ['city', 'trade'] }
+// Which fields belong to a step (in the order on screen), and when each one is filled in correctly
+const stepFields = { website: ['website'], platform: ['platform'], business: ['trade', 'city'] }
 const isValid = (field) => (field === 'website' ? isWebsiteAddress(answers.website) : answers[field].trim() !== '')
 
 const message = computed(() => buildIntakeMessage(props.text.email, answers))
 const mailtoLink = computed(() => buildIntakeMailto(props.text.email, answers))
 const isComplete = computed(() => Object.keys(answers).every(isValid))
+
+// An error disappears as soon as its field is right
+watch(answers, () => {
+  Object.keys(errors).forEach((field) => { if (isValid(field)) errors[field] = '' })
+})
 
 // Shows an error per wrong field and puts the cursor in the first one
 function validateStep() {

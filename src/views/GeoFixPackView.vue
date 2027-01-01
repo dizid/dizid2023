@@ -110,6 +110,11 @@ useHead(computed(() => ({
   background: #fbbf24;
 }
 
+/* One gap between sections instead of two */
+.section + .section {
+  padding-top: 0;
+}
+
 .pack-title {
   font-size: var(--text-4xl);
   font-weight: 700;
@@ -136,6 +141,7 @@ useHead(computed(() => ({
 
 .pack-price-amount {
   font-size: var(--text-3xl);
+  color: var(--color-text-primary);
 }
 
 .pack-price-note,
@@ -245,7 +251,7 @@ useHead(computed(() => ({
 }
 
 .pack-intake {
-  scroll-margin-top: 60px;
+  scroll-margin-top: 100px; /* below the fixed nav bar */
 }
 
 .pack-intake-intro {

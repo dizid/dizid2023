@@ -18,12 +18,12 @@ export const geoFixPackPages = {
     lang: 'en',
     path: '/geo-fix-pack',
     metaTitle: 'AI Visibility Fix Pack (preview) | Dizid',
-    metaDescription: 'Preview of a done-for-you service: six fixed deliverables that help AI assistants read your website and get the facts about your business.',
+    metaDescription: 'Preview of a done-for-you service: six fixed parts that help AI assistants read your website and get the facts about your business.',
     previewBanner: 'Preview. This service is not for sale yet, and the price is a suggestion.',
     otherLanguageLabel: 'Bekijk deze pagina in het Nederlands',
     title: 'AI Visibility Fix Pack',
     subtitle: 'People ask ChatGPT and other AI assistants for a business like yours. I make the files and text that help those assistants read your website and get your facts right.',
-    ctaLabel: 'Fill in the 3 questions',
+    ctaLabel: 'Answer the 3 questions',
     price: {
       label: 'Suggested price',
       amount: SUGGESTED_PRICE,
@@ -36,7 +36,7 @@ export const geoFixPackPages = {
       {
         icon: 'fa-solid fa-magnifying-glass-chart',
         title: 'A scan before the work',
-        text: 'My own tool, Foreground, puts customer questions to AI assistants and counts how often your business is named. That is your starting point.'
+        text: 'My own tool, Foreground, asks AI assistants the questions customers ask, and counts how often your business is named. That is your starting point.'
       },
       {
         icon: 'fa-solid fa-robot',
@@ -60,7 +60,7 @@ export const geoFixPackPages = {
       },
       {
         icon: 'fa-solid fa-rotate',
-        title: 'A second scan after 2 weeks',
+        title: 'A second scan, 2 weeks later',
         text: 'The same Foreground scan again, so you can compare it with the first one.'
       }
     ],
@@ -107,7 +107,7 @@ export const geoFixPackPages = {
       next: 'Next',
       send: 'Open the email',
       messageTitle: 'Your message',
-      fallback: 'Does no email app open? Copy the message above and send it to',
+      fallback: 'If no email app opens, copy the message above and send it to',
       email: {
         subject: 'AI Visibility Fix Pack',
         greeting: 'Hi Marc,',
@@ -122,13 +122,13 @@ export const geoFixPackPages = {
   nl: {
     lang: 'nl',
     path: '/nl/geo-fix-pack',
-    metaTitle: 'AI-zichtbaarheid fixpakket (preview) | Dizid',
+    metaTitle: 'AI-zichtbaarheidspakket (preview) | Dizid',
     metaDescription: 'Preview van een dienst: zes vaste onderdelen die AI-assistenten helpen je website te lezen en de feiten over je bedrijf te vinden.',
     previewBanner: 'Preview. Deze dienst is nog niet te koop en de prijs is een voorstel.',
     otherLanguageLabel: 'View this page in English',
-    title: 'AI-zichtbaarheid fixpakket',
-    subtitle: 'Mensen vragen ChatGPT en andere AI-assistenten om een bedrijf zoals dat van jou. Ik maak de bestanden en teksten waarmee die assistenten je website kunnen lezen en de juiste feiten vinden.',
-    ctaLabel: 'Vul de 3 vragen in',
+    title: 'AI-zichtbaarheidspakket',
+    subtitle: 'Mensen vragen ChatGPT en andere AI-assistenten om een bedrijf zoals dat van jou. Ik maak bestanden en teksten die zulke assistenten helpen je website te lezen en de juiste feiten te vinden.',
+    ctaLabel: 'Beantwoord de 3 vragen',
     price: {
       label: 'Voorgestelde prijs',
       amount: SUGGESTED_PRICE,
@@ -146,7 +146,7 @@ export const geoFixPackPages = {
       {
         icon: 'fa-solid fa-robot',
         title: 'Een verbeterde robots.txt',
-        text: 'In robots.txt staat wat crawlers op je website mogen lezen. Ik pas dat bestand aan, zodat de crawlers van AI-assistenten erbij mogen.'
+        text: 'In robots.txt staat wat crawlers op je website mogen lezen. Ik pas dat bestand aan, zodat de crawlers van AI-assistenten je website mogen lezen.'
       },
       {
         icon: 'fa-solid fa-file-lines',
@@ -160,12 +160,12 @@ export const geoFixPackPages = {
       },
       {
         icon: 'fa-solid fa-circle-question',
-        title: 'Een tekstblok met vragen en diensten',
+        title: 'Een tekstblok met veelgestelde vragen en diensten',
         text: 'Duidelijke, feitelijke tekst over wat je doet, klaar om op je website te zetten.'
       },
       {
         icon: 'fa-solid fa-rotate',
-        title: 'Een tweede scan na 2 weken',
+        title: 'Een tweede scan, 2 weken later',
         text: 'Dezelfde Foreground-scan nog een keer, zodat je die met de eerste kunt vergelijken.'
       }
     ],
@@ -176,7 +176,7 @@ export const geoFixPackPages = {
     fitYes: [
       'Je hebt een bedrijf met een duidelijk vak, in een stad of regio.',
       'Je hebt al een website, bijvoorbeeld in WordPress, Shopify of Wix.',
-      'Je wilt dat de bestanden en teksten voor je gemaakt worden.'
+      'Je wilt dat ik de bestanden en teksten voor je maak.'
     ],
     fitNoTitle: 'Zit er niet bij',
     fitNo: [
@@ -200,23 +200,23 @@ export const geoFixPackPages = {
       otherPlatform: 'Anders of weet ik niet',
       cityLabel: 'Stad of regio',
       cityPlaceholder: 'Bijvoorbeeld: Utrecht',
-      tradeLabel: 'Vak',
+      tradeLabel: 'Vak of beroep',
       tradePlaceholder: 'Bijvoorbeeld: loodgieter',
       errors: {
         website: 'Vul het adres van je website in, zoals jouwbedrijf.nl.',
         platform: 'Kies er een. "Anders of weet ik niet" mag ook.',
         city: 'Vul je stad of regio in.',
-        trade: 'Vul je vak in.'
+        trade: 'Vul je vak of beroep in.'
       },
       back: 'Terug',
       next: 'Volgende',
       send: 'Open de e-mail',
       messageTitle: 'Je bericht',
-      fallback: 'Opent er geen e-mailapp? Kopieer het bericht hierboven en stuur het naar',
+      fallback: 'Als er geen e-mailapp opent, kopieer dan het bericht hierboven en stuur het naar',
       email: {
-        subject: 'AI-zichtbaarheid fixpakket',
+        subject: 'AI-zichtbaarheidspakket',
         greeting: 'Hoi Marc,',
-        opening: 'Ik heb interesse in het AI-zichtbaarheid fixpakket. Mijn gegevens:',
+        opening: 'Ik heb interesse in het AI-zichtbaarheidspakket. Mijn gegevens:',
         website: 'Website',
         platform: 'Platform',
         city: 'Stad of regio',
