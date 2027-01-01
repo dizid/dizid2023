@@ -1,14 +1,28 @@
+import { h } from 'vue'
 import HomeView from '../views/HomeView.vue'
 import { blogPosts } from '../data/blogPosts.js'
 import { aiFeaturesPages } from '../data/aiFeaturesPages.js'
+
+// Each post body is its own small chunk, so reading one post doesn't download them all.
+const postBodies = import.meta.glob('../content/blog/*.html', { query: '?raw', import: 'default' })
+
+// The router waits for both the view and the body before rendering, so the
+// prerender and the hydration have the text right away. Every post gets its own
+// wrapper component, so a link from one post to another renders a fresh view.
+const loadBlogPost = (slug) => async () => {
+  const [view, body] = await Promise.all([
+    import('../views/BlogPostView.vue'),
+    postBodies[`../content/blog/${slug}.html`]?.() ?? '' // no HTML file: empty post, not a crash
+  ])
+  return { name: `BlogPost-${slug}`, render: () => h(view.default, { slug, body }) }
+}
 
 // One static route per blog post (not a dynamic /blog/:slug), so vite-ssg
 // prerenders every post to its own HTML file without extra config.
 const blogPostRoutes = blogPosts.map((post) => ({
   path: `/blog/${post.slug}`,
   name: `blog-${post.slug}`,
-  component: () => import('../views/BlogPostView.vue'),
-  props: { slug: post.slug }
+  component: loadBlogPost(post.slug)
 }))
 
 export const routes = [

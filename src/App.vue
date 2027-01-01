@@ -25,8 +25,10 @@ useHead({
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'Organization',
+        '@id': 'https://dizid.com/#organization',
         name: 'Dizid',
         url: 'https://dizid.com',
+        founder: { '@id': 'https://dizid.com/#marc' },
         logo: 'https://dizid.com/dizid-logo.svg',
         email: 'marc@dizid.com',
         sameAs: [
@@ -35,6 +37,19 @@ useHead({
           'https://twitter.com/dizid',
           'https://dev.to/dizid'
         ]
+      })
+    },
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': 'https://dizid.com/#marc',
+        name: 'Marc de Ruijter',
+        jobTitle: 'Full-stack developer',
+        url: 'https://dizid.com/',
+        worksFor: { '@id': 'https://dizid.com/#organization' },
+        sameAs: ['https://linkedin.com/in/dizid', 'https://github.com/dizid']
       })
     }
   ]

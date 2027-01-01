@@ -1,5 +1,9 @@
 import { ViteSSG } from 'vite-ssg'
-import '@fortawesome/fontawesome-free/css/all.min.css'
+// Core + the two icon styles the site uses (solid, brands). all.min.css also shipped
+// the regular style, which nothing here uses.
+import '@fortawesome/fontawesome-free/css/fontawesome.min.css'
+import '@fortawesome/fontawesome-free/css/solid.min.css'
+import '@fortawesome/fontawesome-free/css/brands.min.css'
 // Fonts are served from dizid.com itself (same Inter + JetBrains Mono weights the site
 // used from Google Fonts): no third-party stylesheet blocking the first paint.
 import '@fontsource/inter/400.css'
