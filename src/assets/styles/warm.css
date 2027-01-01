@@ -1,0 +1,66 @@
+/* "Liever maken" theme (2027): warm, light and friendly.
+   Applied to the homepage and /hire only (class set in App.vue), so every other page
+   keeps the dark theme. To roll it out site-wide, move these variables into :root. */
+.theme-warm {
+  color-scheme: light;
+
+  --color-bg-primary: #fff9f2;
+  --color-bg-secondary: #fff0e0;
+  --color-bg-tertiary: #fdf4ea;
+  --color-bg-card: #ffffff;
+  --color-bg-card-hover: #fffcf8;
+
+  --color-text-primary: #33211a;
+  --color-text-secondary: #5f493d;
+  --color-text-muted: #7b6254;
+
+  --color-accent: #c2410c;
+  --color-accent-light: #b03d0b; /* links and icons: darker, so it reads on cream */
+  --color-accent-dark: #9a3412;
+  --color-accent-glow: rgba(194, 65, 12, 0.22);
+
+  --color-secondary: #0f766e;
+  --color-secondary-light: #0f6b64;
+
+  --color-border: #f1dcc6;
+  --color-border-light: #e0bf9f;
+  --color-nav-bg: rgba(255, 249, 242, 0.92);
+  --color-danger: #b91c1c;
+
+  /* Redefined here: the :root versions were already resolved with the dark colours */
+  --gradient-primary: linear-gradient(135deg, #c2410c 0%, #be185d 100%);
+  --gradient-card: linear-gradient(145deg, var(--color-bg-card) 0%, var(--color-bg-tertiary) 100%);
+
+  --shadow-md: 0 4px 12px rgba(120, 60, 20, 0.12);
+  --shadow-lg: 0 12px 28px rgba(120, 60, 20, 0.12);
+  --shadow-xl: 0 20px 40px rgba(120, 60, 20, 0.14);
+  --shadow-glow: 0 8px 24px rgba(194, 65, 12, 0.28);
+
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+/* Overscroll and scrollbar area follow the page */
+body:has(.theme-warm) {
+  background: #fff9f2;
+}
+
+.theme-warm ::selection {
+  color: #ffffff;
+}
+
+.theme-warm a:hover {
+  color: var(--color-accent-dark);
+}
+
+.theme-warm .btn {
+  border-radius: var(--radius-full);
+}
+
+.theme-warm .btn-primary,
+.theme-warm .btn-primary:hover {
+  color: #ffffff;
+}

@@ -31,7 +31,7 @@ const problems = [
       <div class="section-header text-center">
         <h2 class="section-title">Sound familiar?</h2>
         <p class="section-subtitle">
-          Building software is stressful when you're not technical. These are the usual ways it goes wrong.
+          If one of these happened to you, it's not your fault. Software is stressful when you're not technical.
         </p>
       </div>
 
@@ -46,7 +46,7 @@ const problems = [
       </div>
 
       <p class="problem-answer">
-        I work differently: <strong>one person, a fixed price, and a demo every week.</strong>
+        It can feel a lot calmer than this: <strong>one person, a fixed price, and a demo every week.</strong>
       </p>
     </div>
   </section>

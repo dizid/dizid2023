@@ -53,6 +53,7 @@ const resetForm = () => {
           <h2 class="section-title">Tell me about your project</h2>
           <p class="contact-intro">
             Describe what you need in a few sentences and I'll get back to you.
+            There are no silly questions.
             Want a fixed-price quote? The
             <router-link to="/hire#contact-hire">project brief form</router-link>
             asks for a few more details.
@@ -199,8 +200,8 @@ const resetForm = () => {
             <div class="success-icon">
               <i class="fa-solid fa-check"></i>
             </div>
-            <h3>Message Sent!</h3>
-            <p>Thanks for reaching out. I'll get back to you soon.</p>
+            <h3>Thank you, I've got your message!</h3>
+            <p>It's good to hear from you. I'll get back to you soon.</p>
             <button class="btn btn-secondary" @click="resetForm">
               Send Another Message
             </button>
@@ -362,7 +363,7 @@ const resetForm = () => {
   background: rgba(239, 68, 68, 0.1);
   border: 1px solid rgba(239, 68, 68, 0.3);
   border-radius: var(--radius-lg);
-  color: #ef4444;
+  color: var(--color-danger, #ef4444);
   font-size: var(--text-sm);
 }
 

@@ -110,7 +110,7 @@ onUnmounted(() => {
 }
 
 .navbar.scrolled {
-  background: rgba(10, 10, 15, 0.9);
+  background: var(--color-nav-bg, rgba(10, 10, 15, 0.9));
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--color-border);
   padding: var(--space-3) 0;
