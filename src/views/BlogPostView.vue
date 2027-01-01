@@ -8,18 +8,12 @@ import { useBreadcrumbSchema } from '../composables/useBreadcrumbSchema.js'
 import { blogPosts, blogPostUrl, SITE_URL } from '../data/blogPosts.js'
 
 const props = defineProps({
-  slug: { type: String, required: true }
-})
-
-// All post bodies, bundled into this route's chunk (small HTML strings).
-const postBodies = import.meta.glob('../content/blog/*.html', {
-  query: '?raw',
-  import: 'default',
-  eager: true
+  slug: { type: String, required: true },
+  // The post's HTML, fetched by the route before this view renders (src/router)
+  body: { type: String, required: true }
 })
 
 const post = computed(() => blogPosts.find((entry) => entry.slug === props.slug))
-const bodyHtml = computed(() => postBodies[`../content/blog/${props.slug}.html`] || '')
 const canonicalUrl = computed(() => blogPostUrl(props.slug))
 
 // "2026-11-09" -> "9 November 2026" (fixed locale, so prerender and browser match)
@@ -96,7 +90,7 @@ useBreadcrumbSchema([
           Marc de Ruijter ·
           <time :datetime="post.datePublished">{{ formatDate(post.datePublished) }}</time>
         </p>
-        <div class="post-body" v-html="bodyHtml"></div>
+        <div class="post-body" v-html="body"></div>
       </div>
     </article>
   </div>
