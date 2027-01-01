@@ -69,6 +69,22 @@ export const routes = [
     component: () => import('../views/AiFeaturesView.vue'),
     props: { lang: 'en' }
   },
+  // AI Visibility Fix Pack, English + Dutch: preview only, noindex and not linked
+  // from any page until Marc approves the offer (T-1260)
+  // (paths also in src/data/geoFixPack.js; not imported here, to keep its text
+  // out of the bundle every page loads)
+  {
+    path: '/geo-fix-pack',
+    name: 'geo-fix-pack-en',
+    component: () => import('../views/GeoFixPackView.vue'),
+    props: { lang: 'en' }
+  },
+  {
+    path: '/nl/geo-fix-pack',
+    name: 'geo-fix-pack-nl',
+    component: () => import('../views/GeoFixPackView.vue'),
+    props: { lang: 'nl' }
+  },
   {
     path: '/what-is-dizid',
     name: 'what-is-dizid',
