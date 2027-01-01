@@ -13,6 +13,13 @@ const props = defineProps({
   body: { type: String, required: true }
 })
 
+// Like v-html, but keeps the prerendered text on load: v-html writes it again during
+// hydration, which repaints the whole post and delays the largest paint on phones.
+const vPostBody = {
+  getSSRProps: ({ value }) => ({ innerHTML: value }),
+  mounted: (el, { value }) => { if (!el.firstChild) el.innerHTML = value }
+}
+
 const post = computed(() => blogPosts.find((entry) => entry.slug === props.slug))
 const canonicalUrl = computed(() => blogPostUrl(props.slug))
 
@@ -90,7 +97,7 @@ useBreadcrumbSchema([
           Marc de Ruijter ·
           <time :datetime="post.datePublished">{{ formatDate(post.datePublished) }}</time>
         </p>
-        <div class="post-body" v-html="body"></div>
+        <div v-post-body="body" class="post-body"></div>
       </div>
     </article>
   </div>
