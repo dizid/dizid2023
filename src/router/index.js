@@ -12,7 +12,7 @@ const postBodies = import.meta.glob('../content/blog/*.html', { query: '?raw', i
 const loadBlogPost = (slug) => async () => {
   const [view, body] = await Promise.all([
     import('../views/BlogPostView.vue'),
-    postBodies[`../content/blog/${slug}.html`]()
+    postBodies[`../content/blog/${slug}.html`]?.() ?? '' // no HTML file: empty post, not a crash
   ])
   return { name: `BlogPost-${slug}`, render: () => h(view.default, { slug, body }) }
 }
