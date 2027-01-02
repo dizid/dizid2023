@@ -1,7 +1,14 @@
 <script setup>
+import { computed } from 'vue'
+import { useRoute } from 'vue-router'
 import { useHead } from '@unhead/vue'
 import NavBar from './components/NavBar.vue'
 import FooterSection from './components/FooterSection.vue'
+
+// Pages that use the warm "liever maken" theme (assets/styles/warm.css)
+const WARM_PAGES = ['home', 'hire']
+const route = useRoute()
+const isWarmPage = computed(() => WARM_PAGES.includes(route.name))
 
 // Sitewide structured data — doesn't vary per route, unlike title/description/OG
 // (those are set per-view via useHead in HomeView/ProjectsView/HireView).
@@ -57,7 +64,7 @@ useHead({
 </script>
 
 <template>
-  <div class="app">
+  <div class="app" :class="{ 'theme-warm': isWarmPage }">
     <NavBar />
     <main>
       <router-view />

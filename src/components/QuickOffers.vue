@@ -79,8 +79,8 @@ import { quickOffers } from '../data/services.js'
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(16, 185, 129, 0.1);
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  background: color-mix(in srgb, var(--color-secondary) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-secondary) 20%, transparent);
   border-radius: var(--radius-lg);
   color: var(--color-secondary-light);
   font-size: var(--text-lg);

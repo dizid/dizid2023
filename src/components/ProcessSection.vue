@@ -27,7 +27,7 @@ const steps = [
       <div class="section-header text-center">
         <h2 class="section-title">How it works</h2>
         <p class="section-subtitle">
-          Four steps, and you're never left guessing where things stand.
+          Four simple steps, and you're never left guessing where things stand.
         </p>
       </div>
 

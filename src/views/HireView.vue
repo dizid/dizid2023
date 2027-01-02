@@ -5,6 +5,8 @@ import { useHead } from '@unhead/vue'
 import { useBreadcrumbSchema } from '../composables/useBreadcrumbSchema.js'
 import WhoShouldUseSection from '../components/WhoShouldUseSection.vue'
 import QuickOffers from '../components/QuickOffers.vue'
+import PriceClarity from '../components/PriceClarity.vue'
+import HelloIllustration from '../components/HelloIllustration.vue'
 
 useHead({
   title: 'Hire a Vue.js & AI Developer | Dizid',
@@ -148,6 +150,7 @@ const stats = [
 
       <div class="container hero-content">
         <div class="hero-text">
+          <HelloIllustration class="hire-art" />
           <span class="hero-badge">
             <i class="fa-solid fa-circle-check"></i>
             Available for projects
@@ -191,6 +194,8 @@ const stats = [
             Project-based engagements. Fixed scope, fixed price, fast delivery.
           </p>
         </div>
+
+        <PriceClarity />
 
         <div class="services-grid">
           <div v-for="service in services" :key="service.title" class="service-card card">
@@ -358,8 +363,8 @@ const stats = [
           <div class="contact-info-hire">
             <h2 class="section-title">Let's Build Something</h2>
             <p class="contact-intro">
-              Tell me about your project. I'll get back to you within 24 hours
-              with an estimate and timeline.
+              Tell me about your idea in your own words, no need to be technical.
+              I'll get back to you within 24 hours with a fixed-price quote and timeline.
             </p>
 
             <div class="process-steps">
@@ -511,7 +516,7 @@ const stats = [
               <div class="success-icon">
                 <i class="fa-solid fa-check"></i>
               </div>
-              <h3>Project Brief Received!</h3>
+              <h3>Thank you, I've got your brief!</h3>
               <p>I'll review your project and get back to you within 24 hours with a scope and estimate.</p>
             </div>
           </div>
@@ -545,16 +550,16 @@ const stats = [
   left: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(circle at 30% 30%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
-              radial-gradient(circle at 70% 70%, rgba(16, 185, 129, 0.07) 0%, transparent 50%);
+  background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--color-accent) 10%, transparent) 0%, transparent 50%),
+              radial-gradient(circle at 70% 70%, color-mix(in srgb, var(--color-secondary) 7%, transparent) 0%, transparent 50%);
 }
 
 .hero-grid {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--color-accent) 3%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-accent) 3%, transparent) 1px, transparent 1px);
   background-size: 60px 60px;
   mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
 }
@@ -578,13 +583,18 @@ const stats = [
   }
 }
 
+.hire-art {
+  max-width: 260px;
+  margin-bottom: var(--space-4);
+}
+
 .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
   padding: var(--space-2) var(--space-4);
-  background: rgba(16, 185, 129, 0.1);
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  background: color-mix(in srgb, var(--color-secondary) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-secondary) 30%, transparent);
   border-radius: var(--radius-full);
   color: var(--color-secondary-light);
   font-size: var(--text-sm);
@@ -699,8 +709,8 @@ const stats = [
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(99, 102, 241, 0.1);
-  border: 1px solid rgba(99, 102, 241, 0.2);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, transparent);
   border-radius: var(--radius-xl);
   font-size: var(--text-2xl);
   color: var(--color-accent-light);
@@ -823,8 +833,8 @@ const stats = [
   align-items: center;
   gap: var(--space-2);
   padding: var(--space-2) var(--space-3);
-  background: rgba(99, 102, 241, 0.1);
-  border: 1px solid rgba(99, 102, 241, 0.2);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, transparent);
   border-radius: var(--radius-full);
   font-size: var(--text-xs);
   color: var(--color-accent-light);
@@ -906,7 +916,7 @@ const stats = [
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(99, 102, 241, 0.1);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
   border-radius: var(--radius-xl);
   font-size: var(--text-xl);
   color: var(--color-accent-light);
@@ -1088,7 +1098,7 @@ select.form-input {
   background: rgba(239, 68, 68, 0.1);
   border: 1px solid rgba(239, 68, 68, 0.3);
   border-radius: var(--radius-lg);
-  color: #ef4444;
+  color: var(--color-danger, #ef4444);
   font-size: var(--text-sm);
 }
 

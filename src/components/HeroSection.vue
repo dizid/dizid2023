@@ -1,4 +1,6 @@
 <script setup>
+import HelloIllustration from './HelloIllustration.vue'
+
 // Everything a non-technical customer gets, in the order they care about it.
 // Each point is already promised on /hire (fixed scope + price, 24h quote,
 // weekly demos, solo builder).
@@ -31,7 +33,7 @@ const scrollToProof = () => {
 
     <div class="container hero-content">
       <div class="hero-text">
-        <p class="hero-eyebrow">Marc de Ruijter &middot; Developer &amp; project lead</p>
+        <p class="hero-eyebrow">Hi, I'm Marc de Ruijter &middot; Developer &amp; project lead</p>
         <h1 class="hero-title">
           Your software project, built <span class="text-gradient">and managed</span> by one person.
         </h1>
@@ -52,6 +54,8 @@ const scrollToProof = () => {
           </button>
         </div>
 
+        <p class="hero-note">Asking is free, and a few sentences is plenty.</p>
+
         <div class="stats-bar">
           <div v-for="stat in stats" :key="stat.label" class="stat-item">
             <span class="stat-value">{{ stat.value }}</span>
@@ -61,6 +65,7 @@ const scrollToProof = () => {
       </div>
 
       <div class="hero-visual">
+        <HelloIllustration />
         <div class="promise-card">
           <p class="promise-title">Working with me</p>
           <ul class="promise-list">
@@ -105,8 +110,8 @@ const scrollToProof = () => {
      whenever the hero grew while fonts loaded (layout shift ~0.22 on phones). */
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 30% 30%, rgba(99, 102, 241, 0.08) 0%, transparent 50%),
-              radial-gradient(circle at 70% 70%, rgba(16, 185, 129, 0.05) 0%, transparent 50%);
+  background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--color-accent) 8%, transparent) 0%, transparent 50%),
+              radial-gradient(circle at 70% 70%, color-mix(in srgb, var(--color-secondary) 5%, transparent) 0%, transparent 50%);
   background-size: 200% 200%;
   background-position: center;
   background-repeat: no-repeat;
@@ -116,8 +121,8 @@ const scrollToProof = () => {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--color-accent) 3%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-accent) 3%, transparent) 1px, transparent 1px);
   background-size: 60px 60px;
   mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
 }
@@ -168,7 +173,12 @@ const scrollToProof = () => {
 .hero-actions {
   display: flex;
   gap: var(--space-4);
-  margin-bottom: var(--space-10);
+  margin-bottom: var(--space-4);
+}
+
+.hero-note {
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-8);
 }
 
 .btn-lg {
@@ -204,7 +214,9 @@ const scrollToProof = () => {
 /* "Working with me" card */
 .hero-visual {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
 }
 
 .promise-card {
